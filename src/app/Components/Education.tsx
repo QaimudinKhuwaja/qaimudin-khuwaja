@@ -5,8 +5,16 @@ import { motion } from "framer-motion";
 const educationData = [
   {
     title: "GIAIC (Governor Sindh Initiative for Artificial Intelligence Courses)",
-    year: "2025 - Present",
+    year: "2024 – Present",
     desc: "Cloud Native Applied Generative AI and Agentic AI",
+    status: "In Progress",
+    highlight: "Currently studying Forward Deployed Engineering (FDE), 2026",
+  },
+  {
+    title: "Saylani Mass IT Training (SMIT)",
+    year: "2025 – 2026",
+    desc: "Modern Web and Application Development (1-year course)",
+    status: "Completed",
   },
 ];
 
@@ -61,6 +69,16 @@ const Education = () => {
                   {item.title}
                 </h3>
                 <p className="text-sm sm:text-base text-neutral-300">{item.desc}</p>
+                {item.highlight && (
+                  <p className="text-xs sm:text-sm text-purple-400 mt-2 font-medium italic">
+                    {item.highlight}
+                  </p>
+                )}
+                {item.status && (
+                  <span className="inline-block mt-3 px-2 py-1 text-xs font-medium text-yellow-400 border border-yellow-400/30 rounded-md">
+                    {item.status}
+                  </span>
+                )}
               </div>
             </motion.div>
           ))}

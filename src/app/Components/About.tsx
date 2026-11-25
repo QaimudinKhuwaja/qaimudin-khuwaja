@@ -60,7 +60,8 @@ export default function About() {
             <span className="text-pink-400 font-semibold">Agentic AI</span> and{" "}
             <span className="text-purple-400">AI automation</span> using the OpenAI Agents SDK.
             Currently studying at{" "}
-            <span className="text-yellow-400 font-semibold">GIAIC</span> (Cloud Native Applied Generative AI and Agentic AI),
+            <span className="text-yellow-400 font-semibold">GIAIC</span> (since 2024) with a focus on Forward Deployed Engineering (FDE),
+            and completed Modern Web and Application Development at SMIT.
             I build solutions that bridge intelligent AI systems with exceptional user experiences.
           </p>
         </motion.div>
