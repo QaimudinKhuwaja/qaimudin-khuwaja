@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
-import { FaEnvelope, FaGithub, FaLinkedin, FaPhoneAlt, FaMapMarkerAlt } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 export default function ContactPage() {
   const [isMounted, setIsMounted] = useState(false);
@@ -42,24 +42,8 @@ export default function ContactPage() {
           </h1>
           <p className="text-neutral-300 leading-relaxed">
             I’d love to hear from you! Whether you have a project idea, want to
-            collaborate, or just want to say hi — feel free to reach out.
+            collaborate, or just want to say hi — feel free to reach out through my social profiles.
           </p>
-
-          {/* Contact Details */}
-          <div className="space-y-4 text-neutral-300">
-            <p className="flex items-center gap-3">
-              <FaEnvelope className="text-yellow-400" /> 
-              farazahmedkhuwaja171@gmail.com
-            </p>
-            <p className="flex items-center gap-3">
-              <FaPhoneAlt className="text-purple-400" /> 
-              +923113906067
-            </p>
-            <p className="flex items-center gap-3">
-              <FaMapMarkerAlt className="text-pink-400" /> 
-              Gambat, Sindh, Pakistan
-            </p>
-          </div>
 
           {/* Social Links */}
           <div className="flex gap-5 mt-6">
@@ -67,6 +51,7 @@ export default function ContactPage() {
               href="https://github.com/QaimudinKhuwaja"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Visit GitHub profile"
               className="w-12 h-12 flex items-center justify-center rounded-full bg-neutral-800 text-yellow-400 hover:bg-yellow-500 hover:text-black transition"
             >
               <FaGithub size={22} />
@@ -75,6 +60,7 @@ export default function ContactPage() {
               href="https://www.linkedin.com/in/qaimudin-khuwaja-7127252b4"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Connect on LinkedIn"
               className="w-12 h-12 flex items-center justify-center rounded-full bg-neutral-800 text-blue-400 hover:bg-blue-500 hover:text-black transition"
             >
               <FaLinkedin size={22} />

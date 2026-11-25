@@ -3,11 +3,8 @@ import React from "react";
 import { motion } from "framer-motion";
 
 const pinPointsData = [
-  { icon: "🚀", title: "Projects", desc: "100+ projects completed" },
+  { icon: "🚀", title: "Projects", desc: "15+ projects deployed" },
   { icon: "🏆", title: "Hackathons", desc: "3+ hackathons participated" },
-  { icon: "🗣️", title: "Languages", desc: "English, Urdu" },
-  { icon: "🎓", title: "Hobbies", desc: "Coding, Reading, Writing" },
-  { icon: "🙆‍♂️", title: "Age", desc: "17 years old" },
 ];
 
 const Pinpoints = () => {
@@ -31,7 +28,7 @@ const Pinpoints = () => {
       </motion.h1>
 
       {/* Diamond Grid */}
-      <div className="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-10 place-items-center">
+      <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-10 place-items-center">
         {pinPointsData.map((item, i) => (
           <motion.div
             key={i}

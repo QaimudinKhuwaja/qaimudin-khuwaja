@@ -39,7 +39,7 @@ export default function Hero() {
               transition={{ delay: 0.5, duration: 1 }}
               className="text-lg md:text-xl font-medium text-neutral-400"
             >
-              Transforming Ideas into Modern Web Experiences 🧠
+              Full Stack & Agentic AI Developer
             </motion.h2>
 
             <motion.p
@@ -48,14 +48,7 @@ export default function Hero() {
               transition={{ delay: 0.7, duration: 1 }}
               className="text-base md:text-lg text-neutral-300 max-w-lg leading-relaxed"
             >
-              I’m a{" "}
-              <span className="text-yellow-400 font-semibold">
-                Frontend Web Developer
-              </span>{" "}
-              — building clean, fast and accessible experiences with{" "}
-              <span className="text-purple-400">React</span>,{" "}
-              <span className="text-pink-400">Next.js</span> and{" "}
-              <span className="text-blue-400">Tailwind CSS</span>.
+              Building intelligent applications with Next.js, FastAPI, Python and the OpenAI Agents SDK.
             </motion.p>
 
             {/* Links */}
@@ -81,17 +74,13 @@ export default function Hero() {
                   label: "LinkedIn",
                   gradient: "from-blue-500 to-blue-700",
                 },
-                {
-                  href: "mailto:farazahmedkhuwaja171@gmail.com",
-                  label: "Email",
-                  gradient: "from-yellow-500 to-yellow-700",
-                },
               ].map((btn, i) => (
                 <a
                   key={i}
                   href={btn.href}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label={btn.label}
                   className={`px-5 py-2.5 rounded-xl bg-gradient-to-r ${btn.gradient} text-black font-semibold hover:opacity-90 transition`}
                 >
                   {btn.label}
