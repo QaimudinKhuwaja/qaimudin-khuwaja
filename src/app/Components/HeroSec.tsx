@@ -3,129 +3,124 @@
 import Image from "next/image";
 import myphoto from "../assets/qaimudin-khuwaja.png";
 import { motion } from "framer-motion";
-import { ChevronDown } from "lucide-react";
+import { Github, Linkedin, FileText, ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 export default function Hero() {
   return (
-    <header className="relative bg-black text-white min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background Glow Effects */}
+    <header className="relative bg-background text-text-primary min-h-screen flex items-center justify-center pt-20">
+      {/* Subtle single-hue background glow */}
       <div className="absolute inset-0 -z-10">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-purple-500/30 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-20 right-10 w-72 h-72 bg-yellow-500/20 rounded-full blur-3xl animate-pulse delay-1000" />
+        <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-accent/8 rounded-full blur-3xl" />
       </div>
 
       <div className="container mx-auto max-w-6xl px-6 py-16">
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1 }}
-          className="backdrop-blur-md bg-neutral-900/40 border border-neutral-800/70 rounded-3xl p-10 md:p-14 flex flex-col md:flex-row items-center gap-10 shadow-2xl hover:shadow-purple-500/20 transition-all"
+          transition={{ duration: 0.6 }}
+          className="flex flex-col md:flex-row items-center md:items-start gap-12 md:gap-16"
         >
-          {/* LEFT: Name, tagline, description, links */}
-          <div className="w-full md:w-1/2 flex flex-col items-start text-left space-y-6">
+          {/* LEFT: Content */}
+          <div className="flex-1 flex flex-col items-start text-left space-y-6 order-2 md:order-1">
             <motion.h1
-              initial={{ opacity: 0, x: -40 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.3, duration: 1 }}
-              className="text-4xl md:text-6xl font-extrabold leading-tight bg-gradient-to-r from-yellow-400 via-purple-400 to-pink-500 bg-clip-text text-transparent"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.2, duration: 0.6 }}
+              className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-text-primary"
             >
               Qaimudin Khuwaja
             </motion.h1>
 
-            {/* Tagline */}
             <motion.h2
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.5, duration: 1 }}
-              className="text-lg md:text-xl font-medium text-neutral-400"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.3, duration: 0.6 }}
+              className="text-xl md:text-2xl font-medium text-accent"
             >
               Full Stack & Agentic AI Developer
             </motion.h2>
 
             <motion.p
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.7, duration: 1 }}
-              className="text-base md:text-lg text-neutral-300 max-w-lg leading-relaxed"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.4, duration: 0.6 }}
+              className="text-lg text-text-secondary max-w-xl leading-relaxed"
             >
               Building intelligent applications with Next.js, FastAPI, Python and the OpenAI Agents SDK.
             </motion.p>
 
-            {/* Links */}
+            {/* Buttons */}
             <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 1.2, duration: 1 }}
-              className="mt-6 flex items-center gap-5 flex-wrap"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.5, duration: 0.6 }}
+              className="flex flex-col sm:flex-row items-start gap-4 pt-4"
             >
-              {[
-                {
-                  href: "https://drive.google.com/file/d/1j0rXJtmmzoht6E_ZoPgUL5xJ5Fk3aZbK/view?usp=drive_link",
-                  label: "Resume",
-                  gradient: "from-purple-500 to-yellow-500",
-                },
-                {
-                  href: "https://github.com/QaimudinKhuwaja/",
-                  label: "GitHub",
-                  gradient: "from-gray-700 to-gray-900",
-                },
-                {
-                  href: "https://www.linkedin.com/in/qaimudin-khuwaja-7127252b4",
-                  label: "LinkedIn",
-                  gradient: "from-blue-500 to-blue-700",
-                },
-              ].map((btn, i) => (
+              <Link
+                href="/projects"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-accent text-white font-medium rounded-lg hover:bg-accent-hover transition-colors"
+              >
+                View Projects
+                <ArrowRight size={18} />
+              </Link>
+
+              <div className="flex items-center gap-3">
                 <a
-                  key={i}
-                  href={btn.href}
+                  href="https://drive.google.com/file/d/1j0rXJtmmzoht6E_ZoPgUL5xJ5Fk3aZbK/view?usp=drive_link"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={btn.label}
-                  className={`px-5 py-2.5 rounded-xl bg-gradient-to-r ${btn.gradient} text-black font-semibold hover:opacity-90 transition`}
+                  aria-label="Resume"
+                  className="inline-flex items-center gap-2 px-6 py-3 border border-border text-text-secondary font-medium rounded-lg hover:border-accent hover:text-accent transition-colors"
                 >
-                  {btn.label}
+                  <FileText size={18} />
+                  Resume
                 </a>
-              ))}
+                <a
+                  href="https://github.com/QaimudinKhuwaja/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub profile"
+                  className="inline-flex items-center gap-2 px-6 py-3 border border-border text-text-secondary font-medium rounded-lg hover:border-accent hover:text-accent transition-colors"
+                >
+                  <Github size={18} />
+                  GitHub
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/qaimudin-khuwaja-7127252b4"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn profile"
+                  className="inline-flex items-center gap-2 px-6 py-3 border border-border text-text-secondary font-medium rounded-lg hover:border-accent hover:text-accent transition-colors"
+                >
+                  <Linkedin size={18} />
+                  LinkedIn
+                </a>
+              </div>
             </motion.div>
           </div>
 
-          {/* RIGHT: Profile image with rotating ring */}
+          {/* RIGHT: Profile Photo */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
+            initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.6, duration: 1 }}
-            className="w-full md:w-1/2 flex items-center justify-center"
+            transition={{ delay: 0.3, duration: 0.6 }}
+            className="flex-shrink-0 order-1 md:order-2"
           >
-            <div className="relative group">
-              {/* Rotating gradient ring */}
-              <div className="absolute inset-0 rounded-full border-4 border-transparent animate-spin-slow bg-gradient-to-tr from-yellow-400 via-purple-500 to-pink-500 [mask-composite:exclude] blur-xl opacity-50" />
-
-              <div className="relative w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden ring-4 ring-purple-500/40 group-hover:ring-yellow-400/60 transition-all duration-500">
-                <Image
-                  src={myphoto}
-                  alt="Qaimudin Khuwaja"
-                  width={300}
-                  height={300}
-                  className="object-cover w-full h-full scale-100 group-hover:scale-105 transition-transform duration-500"
-                  priority
-                />
-              </div>
+            <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden border-2 border-border ring-1 ring-accent/20 group hover:ring-accent/40 transition-all duration-300">
+              <Image
+                src={myphoto}
+                alt="Qaimudin Khuwaja - Full Stack & Agentic AI Developer"
+                width={320}
+                height={320}
+                className="object-cover w-full h-full"
+                priority
+                sizes="(max-width: 768px) 256px, 320px"
+              />
             </div>
           </motion.div>
-        </motion.div>
-
-        {/* Divider + Scroll Down */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.5, duration: 1 }}
-          className="mt-10 max-w-3xl mx-auto flex flex-col items-center gap-3"
-        >
-          <div className="h-px w-full bg-gradient-to-r from-transparent via-purple-400/40 to-transparent" />
-          <ChevronDown className="text-purple-400 animate-bounce" size={32} />
         </motion.div>
       </div>
     </header>
   );
 }
-
