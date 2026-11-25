@@ -1,22 +1,20 @@
 "use client";
 
-import Image from "next/image";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { usePathname } from "next/navigation"; 
-import logo from "../assets/lion.png";
+import { usePathname } from "next/navigation";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const pathname = usePathname(); // ✅ current route ka path mil jayega
+  const pathname = usePathname();
 
   const navLinks = [
     { name: "Home", href: "/" },
-    { name: "About", href: "/About" },
-    { name: "Projects", href: "/Projects" },
-    { name: "Services", href: "/Services" },
-    { name: "Contact", href: "/Contact" },
+    { name: "About", href: "/about" },
+    { name: "Projects", href: "/projects" },
+    { name: "Services", href: "/services" },
+    { name: "Contact", href: "/contact" },
   ];
 
   return (
@@ -27,24 +25,13 @@ export default function Navbar() {
       className="fixed w-full top-0 left-0 z-50 bg-black/50 backdrop-blur-lg border-b border-neutral-800 shadow-lg"
     >
       <div className="max-w-7xl mx-auto px-6 md:px-10 py-3 flex items-center justify-between">
-        {/* Logo + Brand */}
-        <div className="flex items-center gap-3">
-          <Image
-            src={logo}
-            alt="Logo"
-            width={42}
-            height={42}
-            className="rounded-full shadow-md"
-          />
-          <a
-            href="https://tech-inizio.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-lg md:text-2xl font-extrabold tracking-wide bg-gradient-to-r from-yellow-400 via-purple-400 to-pink-500 bg-clip-text text-transparent drop-shadow-md hover:opacity-80 transition"
-          >
-            Tech Inizio
-          </a>
-        </div>
+        {/* Brand */}
+        <Link
+          href="/"
+          className="text-lg md:text-2xl font-extrabold tracking-wide bg-gradient-to-r from-yellow-400 via-purple-400 to-pink-500 bg-clip-text text-transparent drop-shadow-md hover:opacity-80 transition"
+        >
+          Qaimudin Khuwaja
+        </Link>
 
         {/* Desktop Menu */}
         <ul className="hidden md:flex items-center gap-8 text-neutral-200 font-medium">
