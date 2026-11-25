@@ -37,64 +37,31 @@ export default function About() {
           className="backdrop-blur-md bg-neutral-900/50 border border-neutral-800/70 rounded-3xl p-8 md:p-12 shadow-2xl hover:shadow-purple-500/20 transition-all text-left"
         >
           <p className="text-neutral-300 leading-relaxed text-lg mb-6">
-            My self{" "}
+            I am{" "}
             <span className="text-yellow-400 font-semibold">
-              Qaimudin Khuwaja😎
+              Qaimudin Khuwaja
             </span>
-            . I am a{" "}
+            , a{" "}
             <span className="text-purple-400 font-semibold">
-              Frontend Developer
+              Full Stack & Agentic AI Developer
             </span>{" "}
             with{" "}
             <span className="text-pink-400 font-semibold">
-              1.5+ years of experience
-            </span>
-            , and a portfolio of{" "}
-            <span className="text-yellow-400 font-semibold">100+ projects</span>
-            , including websites, e-commerce platforms, resume builders, and
-            dynamic portfolios.
-          </p>
-
-          <p className="text-neutral-300 leading-relaxed text-lg mb-6">
-            My expertise includes{" "}
-            <span className="text-pink-400">
-              Next.js, React.js, Tailwind CSS, TypeScript, HTML, CSS, and
-              JavaScript
-            </span>
-            , where I focus on building fast, responsive, and user-friendly
-            applications. 😊
-          </p>
-
-          <p className="text-neutral-300 leading-relaxed text-lg mb-6">
-            Alongside frontend development, I am deeply engaged in{" "}
-            <span className="text-yellow-400 font-semibold">Agentic AI 🤖</span>,
-            creating{" "}
-            <span className="text-purple-400 font-semibold">
-              AI-driven projects
+              2+ years of experience
             </span>{" "}
-            that solve real-world problems. I also work with{" "}
-            <span className="text-pink-400 font-semibold">Python</span> for
-            automation and AI experiments.
+            building modern web applications and intelligent AI systems.
           </p>
 
           <p className="text-neutral-300 leading-relaxed text-lg">
-            Currently, I am studying at{" "}
-            <span className="text-purple-400 font-semibold">GIAIC</span>, where
-            I actively combine{" "}
-            <span className="text-yellow-400 font-semibold">
-              modern frontend development
-            </span>{" "}
-            with{" "}
-            <span className="text-pink-400 font-semibold">cutting-edge AI</span>
-            . My mission is simple: to bridge the gap between{" "}
-            <span className="text-yellow-400 font-semibold">
-              intelligent AI systems 👀
-            </span>{" "}
-            and{" "}
-            <span className="text-purple-400 font-semibold">
-              user-centric applications
-            </span>{" "}
-            for the next generation of digital experiences. 🙌
+            I specialize in full stack development using{" "}
+            <span className="text-pink-400">Next.js</span>,{" "}
+            <span className="text-purple-400">FastAPI</span>, and{" "}
+            <span className="text-yellow-400">PostgreSQL</span>, combined with{" "}
+            <span className="text-pink-400 font-semibold">Agentic AI</span> and{" "}
+            <span className="text-purple-400">AI automation</span> using the OpenAI Agents SDK.
+            Currently studying at{" "}
+            <span className="text-yellow-400 font-semibold">GIAIC</span> (Cloud Native Applied Generative AI and Agentic AI),
+            I build solutions that bridge intelligent AI systems with exceptional user experiences.
           </p>
         </motion.div>
       </div>

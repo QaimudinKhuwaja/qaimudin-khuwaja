@@ -8,11 +8,6 @@ const educationData = [
     year: "2025 - Present",
     desc: "Cloud Native Applied Generative AI and Agentic AI",
   },
-  {
-    title: "Government Boys Higher Secondary College",
-    year: "2025 - Present",
-    desc: "Continue 2nd year of Intermediate in Pre-engineering ",
-  },
 ];
 
 const Education = () => {

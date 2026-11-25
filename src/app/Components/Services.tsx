@@ -5,34 +5,34 @@ import { Code, Cpu, ShoppingCart, Globe, Database, PenTool } from "lucide-react"
 
 const services = [
   {
-    title: "Frontend Development",
+    title: "Full Stack Web Development",
     icon: <Code size={30} />,
-    desc: "Building fast, responsive, and user-friendly websites using Next.js, React.js, and Tailwind CSS.",
+    desc: "Building scalable web applications with Next.js, FastAPI, and PostgreSQL for modern, performant solutions.",
+  },
+  {
+    title: "AI Agents & Agentic AI Solutions",
+    icon: <Cpu size={30} />,
+    desc: "Developing autonomous AI agents using the OpenAI Agents SDK to solve complex business problems.",
+  },
+  {
+    title: "RAG & Document Intelligence Apps",
+    icon: <Database size={30} />,
+    desc: "Creating intelligent document processing systems with Retrieval-Augmented Generation for accurate insights.",
+  },
+  {
+    title: "AI & Python Automation",
+    icon: <Globe size={30} />,
+    desc: "Automating workflows and processes with Python and AI to improve efficiency and reduce manual work.",
   },
   {
     title: "E-Commerce Solutions",
     icon: <ShoppingCart size={30} />,
-    desc: "Designing and developing scalable e-commerce websites with cart, checkout, and dynamic product features.",
-  },
-  {
-    title: "Portfolio & Resume Builders",
-    icon: <PenTool size={30} />,
-    desc: "Crafting modern, professional, and dynamic portfolios or resume builders tailored for your goals.",
+    desc: "Designing feature-rich e-commerce platforms with cart, checkout, payment integration, and admin dashboards.",
   },
   {
     title: "API Integration",
-    icon: <Database size={30} />,
-    desc: "Seamless API integration for dynamic content, real-time data, and enhanced functionality.",
-  },
-  {
-    title: "AI & Agentic AI",
-    icon: <Cpu size={30} />,
-    desc: "Developing AI-driven solutions and autonomous agents that solve real-world problems.",
-  },
-  {
-    title: "Python Automation",
-    icon: <Globe size={30} />,
-    desc: "Creating automation tools and AI experiments using Python for efficiency and innovation.",
+    icon: <PenTool size={30} />,
+    desc: "Seamless third-party API integration for dynamic content, real-time data, and enhanced functionality.",
   },
 ];
 

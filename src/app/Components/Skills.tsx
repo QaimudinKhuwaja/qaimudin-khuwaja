@@ -5,19 +5,22 @@ import { motion } from "framer-motion";
 import { Code, Palette, Cpu, Globe, Database, GitBranch } from "lucide-react";
 
 const skills = [
-  { name: "HTML / CSS", icon: <Code size={20} /> },
-  { name: "JavaScript", icon: <Code size={20} /> },
-  { name: "TypeScript", icon: <Code size={20} /> },
-  { name: "React.js", icon: <Code size={20} /> },
   { name: "Next.js", icon: <Globe size={20} /> },
+  { name: "React", icon: <Code size={20} /> },
+  { name: "TypeScript", icon: <Code size={20} /> },
   { name: "Tailwind CSS", icon: <Palette size={20} /> },
-  { name: "Sanity CMS", icon: <Database size={20} /> },
+  { name: "JavaScript", icon: <Code size={20} /> },
+  { name: "Python", icon: <Cpu size={20} /> },
+  { name: "FastAPI", icon: <Globe size={20} /> },
+  { name: "PostgreSQL", icon: <Database size={20} /> },
+  { name: "OpenAI Agents SDK", icon: <Cpu size={20} /> },
+  { name: "Prompt & Context Engineering", icon: <Cpu size={20} /> },
+  { name: "AI Automation", icon: <Cpu size={20} /> },
+  { name: "HTML / CSS", icon: <Code size={20} /> },
   { name: "API Integration", icon: <Globe size={20} /> },
   { name: "Git / GitHub", icon: <GitBranch size={20} /> },
+  { name: "Sanity CMS", icon: <Database size={20} /> },
   { name: "Figma", icon: <Palette size={20} /> },
-  { name: "Python (Basic)", icon: <Cpu size={20} /> },
-  { name: "GenAI & Agentic AI", icon: <Cpu size={20} /> },
-  { name: "Frontend Development", icon: <Globe size={20} /> },
 ];
 
 const Skills = () => {
