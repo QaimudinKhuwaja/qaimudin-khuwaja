@@ -16,10 +16,10 @@ export default function ContactPage() {
         >
           <span className="text-sm font-mono text-accent uppercase tracking-wider">Contact</span>
           <h1 className="text-4xl md:text-5xl font-bold text-text-primary mt-2 mb-4">
-            Let's Connect
+            Let&apos;s Connect
           </h1>
           <p className="text-lg text-text-secondary max-w-2xl mx-auto">
-            I'd love to hear from you! Whether you have a project idea, want to collaborate, or just want to say hi — feel free to reach out.
+            I&apos;d love to hear from you! Whether you have a project idea, want to collaborate, or just want to say hi — feel free to reach out.
           </p>
         </motion.div>
 
