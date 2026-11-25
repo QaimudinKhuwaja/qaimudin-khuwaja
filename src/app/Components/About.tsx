@@ -1,72 +1,77 @@
 "use client";
 import { motion } from "framer-motion";
+import { Code2, Sparkles, GraduationCap } from "lucide-react";
 
 export default function About() {
+  const stats = [
+    { icon: <Code2 size={20} />, label: "Experience", value: "2+ Years" },
+    { icon: <Sparkles size={20} />, label: "Focus", value: "Full Stack & AI" },
+    { icon: <GraduationCap size={20} />, label: "Learning", value: "FDE at GIAIC" },
+  ];
+
   return (
     <section
       id="about"
-      className="relative bg-black text-white py-10 px-6 overflow-hidden"
+      className="relative bg-background text-text-primary py-20 px-6"
     >
-      {/* Background Glow */}
-      <div className="absolute inset-0 -z-10">
-        <div className="absolute top-20 right-20 w-72 h-72 bg-purple-500/20 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-20 left-20 w-72 h-72 bg-yellow-500/20 rounded-full blur-3xl animate-pulse delay-1000" />
-      </div>
-
-      <div className="max-w-5xl mx-auto text-center">
-        {/* Heading */}
-        <motion.h2
-          initial={{ opacity: 0, y: -30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1 }}
-          viewport={{ once: true }}
-          className="text-4xl md:text-5xl font-extrabold mb-4 bg-gradient-to-r from-yellow-400 via-purple-400 to-pink-500 bg-clip-text text-transparent"
-        >
-          About Me
-        </motion.h2>
-
-        {/* Divider */}
-        <div className="w-24 h-1 mx-auto bg-gradient-to-r from-yellow-400 via-purple-400 to-pink-500 rounded-full mb-10" />
-
-        {/* Content Card */}
+      <div className="max-w-6xl mx-auto">
+        {/* Section Header */}
         <motion.div
-          initial={{ opacity: 0, y: 40, scale: 0.95 }}
-          whileInView={{ opacity: 1, y: 0, scale: 1 }}
-          transition={{ duration: 1 }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
           viewport={{ once: true }}
-          className="backdrop-blur-md bg-neutral-900/50 border border-neutral-800/70 rounded-3xl p-8 md:p-12 shadow-2xl hover:shadow-purple-500/20 transition-all text-left"
+          className="mb-12"
         >
-          <p className="text-neutral-300 leading-relaxed text-lg mb-6">
-            I am{" "}
-            <span className="text-yellow-400 font-semibold">
-              Qaimudin Khuwaja
-            </span>
-            , a{" "}
-            <span className="text-purple-400 font-semibold">
-              Full Stack & Agentic AI Developer
-            </span>{" "}
-            with{" "}
-            <span className="text-pink-400 font-semibold">
-              2+ years of experience
-            </span>{" "}
-            building modern web applications and intelligent AI systems.
-          </p>
-
-          <p className="text-neutral-300 leading-relaxed text-lg">
-            I specialize in full stack development using{" "}
-            <span className="text-pink-400">Next.js</span>,{" "}
-            <span className="text-purple-400">FastAPI</span>, and{" "}
-            <span className="text-yellow-400">PostgreSQL</span>, combined with{" "}
-            <span className="text-pink-400 font-semibold">Agentic AI</span> and{" "}
-            <span className="text-purple-400">AI automation</span> using the OpenAI Agents SDK.
-            Currently studying at{" "}
-            <span className="text-yellow-400 font-semibold">GIAIC</span> (since 2024) with a focus on Forward Deployed Engineering (FDE),
-            and completed Modern Web and Application Development at SMIT.
-            I build solutions that bridge intelligent AI systems with exceptional user experiences.
-          </p>
+          <span className="text-sm font-mono text-accent uppercase tracking-wider">About</span>
+          <h2 className="text-3xl md:text-4xl font-bold text-text-primary mt-2">
+            Who I Am
+          </h2>
         </motion.div>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          {/* Main Content */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            viewport={{ once: true }}
+            className="md:col-span-2 space-y-6"
+          >
+            <p className="text-lg text-text-secondary leading-relaxed">
+              I am Qaimudin Khuwaja, a Full Stack & Agentic AI Developer with 2+ years of experience building modern web applications and intelligent AI systems.
+            </p>
+
+            <p className="text-lg text-text-secondary leading-relaxed">
+              I specialize in full stack development using Next.js, FastAPI, and PostgreSQL, combined with Agentic AI and AI automation using the OpenAI Agents SDK. Currently studying at GIAIC (since 2024) with a focus on Forward Deployed Engineering (FDE), and completed Modern Web and Application Development at SMIT. I build solutions that bridge intelligent AI systems with exceptional user experiences.
+            </p>
+          </motion.div>
+
+          {/* Stats Cards */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            viewport={{ once: true }}
+            className="space-y-4"
+          >
+            {stats.map((stat, index) => (
+              <div
+                key={index}
+                className="bg-surface border border-border rounded-lg p-4 hover:border-accent transition-colors"
+              >
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="text-accent">
+                    {stat.icon}
+                  </div>
+                  <span className="text-sm text-text-muted font-medium">{stat.label}</span>
+                </div>
+                <p className="text-text-primary font-semibold">{stat.value}</p>
+              </div>
+            ))}
+          </motion.div>
+        </div>
       </div>
     </section>
   );
 }
-
