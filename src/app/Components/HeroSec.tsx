@@ -3,7 +3,7 @@
 import Image from "next/image";
 import myphoto from "../assets/qaimudin-khuwaja.png";
 import { motion } from "framer-motion";
-import { GitHub, Linkedin, FileText, ArrowRight } from "lucide-react";
+import { Github as GitHub, Linkedin, FileText, ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 export default function Hero() {
