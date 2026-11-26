@@ -5,7 +5,7 @@ import { Github, Linkedin, Mail } from "lucide-react";
 
 export default function ContactPage() {
   return (
-    <main className="min-h-screen bg-background text-text-primary flex items-center justify-center px-6 py-20 pt-32">
+    <main className="min-h-dvh bg-background text-text-primary flex items-center justify-center px-6 py-20 pt-32">
       <div className="max-w-4xl w-full">
         {/* Section Header */}
         <motion.div
